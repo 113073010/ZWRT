@@ -57,13 +57,13 @@ jobs:
           CONFIG_PACKAGE_zte-wlan-caldata=y
 
           # Basic switching / DHCP client / management only
-          CONFIG_PACKAGE_sonic-sflow is not set
-          CONFIG_PACKAGE_luci-app-zte-pon is not set
-          CONFIG_PACKAGE_ppp is not set
-          CONFIG_PACKAGE_ppp-mod-pppoe is not set
-          CONFIG_PACKAGE_luci-app-voice is not set
-          CONFIG_PACKAGE_omcproxy is not set
-          CONFIG_PACKAGE_snmpd is not set
+          # CONFIG_PACKAGE_sonic-sflow is not set
+          # CONFIG_PACKAGE_luci-app-zte-pon is not set
+          # CONFIG_PACKAGE_ppp is not set
+          # CONFIG_PACKAGE_ppp-mod-pppoe is not set
+          # CONFIG_PACKAGE_luci-app-voice is not set
+          # CONFIG_PACKAGE_omcproxy is not set
+          # CONFIG_PACKAGE_snmpd is not set
           CONFIG_PACKAGE_uhttpd=y
 
           CONFIG_DEVEL=y
